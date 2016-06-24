@@ -3,6 +3,8 @@
 |LinLee08rock        |ll08rock        |Lin and Lee (2008)                             |
 |LinLee08soil        |ll08soil        |Lin and Lee (2008)                             |
 |loh96               |loh96           |                                               |
+|Lin_fw_rock<br>Lin_hw_rock |Lin11rock|Lin et al. (2011)                              |
+|Lin_fw_soil<br>Lin_hw_soil |Lin11soil|Lin et al. (2011)                              |
 |Camp03_H            |Camp03_H        |                                               |
 |CY_NGAWest2_2013    |CY14Haz         |                                               |
 |ASK_NGAWest2_2013   |ASK14Haz        |                                               |
