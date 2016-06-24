@@ -18,3 +18,5 @@
 |youngs97_rock       |Youngs97Rock    |Youngs et al. (1997)                           |
 |youngs97_soil       |Youngs97Soil    |Youngs et al. (1997)                           |
 |AB03                |AB03Haz         |Atkinson and Boore (2003)                      |
+|kanno2006           |Kanno06         |Kanno et al. (2006)                            |
+|Gregor06Cas         |Gregor06        |Gregor et al. (2006)                           |
