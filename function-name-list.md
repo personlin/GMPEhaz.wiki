@@ -6,17 +6,17 @@
 |Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
 |Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
 |Camp03_H            |Camp03H         |PGA, 0.05 ~ 4.0   |                                               |
-|CY_NGAWest2_2013    |CY14Haz         |PGA, 0.01 ~ 10.0  |                                               |
-|ASK_NGAWest2_2013   |ASK14Haz        |PGA, 0.01 ~ 10.0  |                                               |
-|BSSA_NGAWest2_2013  |BSSA14Haz       |PGA, 0.01 ~ 10.0  |                                               |
-|CB_NGAWest2_2013    |CB14Haz         |PGA, 0.01 ~ 10.0  |                                               |
-|Zhaoetal2006        |Zh06Haz         |PGA, 0.01 ~ 5.0   |                                               |
-|ASB_2013            |ASB13Haz        |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
-|AC_2010             |AC10Haz         |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
-|Bindi_Hor_2013      |BI14Haz         |PGA, 0.01 ~ 3.0   |                                               |
+|CY_NGAWest2_2013    |CY14            |PGA, 0.01 ~ 10.0  |                                               |
+|ASK_NGAWest2_2013   |ASK14           |PGA, 0.01 ~ 10.0  |                                               |
+|BSSA_NGAWest2_2013  |BSSA14          |PGA, 0.01 ~ 10.0  |                                               |
+|CB_NGAWest2_2013    |CB14            |PGA, 0.01 ~ 10.0  |                                               |
+|Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |                                               |
+|ASB_2013            |ASB13           |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
+|AC_2010             |AC10            |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
+|Bindi_Hor_2013      |BI14            |PGA, 0.01 ~ 3.0   |                                               |
 |BCHydroSub_V3       |BCHydroSubV3    |PGA, 0.02 ~ 10.0  |                                               |
 |youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   | Youngs et al. (1997)                           |
 |youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
-|AB03                |AB03Haz         |PGA, 0.04 ~ 3.0   |Atkinson and Boore (2003)                      |
+|AB03                |AB03            |PGA, 0.04 ~ 3.0   |Atkinson and Boore (2003)                      |
 |kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |Kanno et al. (2006)                            |
 |Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |Gregor et al. (2006)                           |
