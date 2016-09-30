@@ -8,6 +8,7 @@
                  "hwflag", "Rx", "rupwidth", "regionflag")
     cnames.AC10 <- c("Mag", "Rjb", "Prd", "ftype", "Vs30")
     cnames.BI14 <- c("Mag", "Rjb", "Prd", "ftype", "Vs30")
+    cnames.I14 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30")
     cnames.Lin11Rock <- c("Mag", "Rrup", "Prd", "hwflag")
     cnames.Lin11Soil <- c("Mag", "Rrup", "Prd", "hwflag")
     cnames.LL08Rock <- c("Mag", "Rrup", "depth", "ftype", "Prd")
