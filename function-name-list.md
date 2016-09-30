@@ -10,12 +10,13 @@
 |ASK_NGAWest2_2013   |ASK14           |PGA, 0.01 ~ 10.0  |                                               |
 |BSSA_NGAWest2_2013  |BSSA14          |PGA, 0.01 ~ 10.0  |                                               |
 |CB_NGAWest2_2013    |CB14            |PGA, 0.01 ~ 10.0  |                                               |
-|Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |                                               |
-|ASB_2013            |ASB13           |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
+|I_NGAWest2_2013     |I14             |PGA, 0.01 ~ 10.0  |[Idriss (2014)](http://earthquakespectra.org/doi/abs/10.1193/070613EQS195M)                                               |
+|Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |                     |
+|ASB_2013            |ASB14           |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
 |AC_2010             |AC10            |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
 |Bindi_Hor_2013      |BI14            |PGA, 0.01 ~ 3.0   |                                               |
 |BCHydroSub_V3       |BCHydroSubV3    |PGA, 0.02 ~ 10.0  |                                               |
-|youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   | Youngs et al. (1997)                           |
+|youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   |Youngs et al. (1997)                           |
 |youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
 |AB03                |AB03            |PGA, 0.04 ~ 3.0   |Atkinson and Boore (2003)                      |
 |kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |Kanno et al. (2006)                            |
