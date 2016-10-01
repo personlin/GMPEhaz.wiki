@@ -24,3 +24,4 @@
 |Zhaoetal2016_cru    |Zh16Cru         |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016a)](http://www.bssaonline.org/content/106/4/1552)|
 |Zhaoetal2016_int    |Zh16Inter       |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)|
 |Zhaoetal2016_slab   |Zh16Slab        |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
+|KAAH_2015           |KAAH15          |PGA, 0.01 ~ 4.0   |[Kale et al.(2015)](http://dx.doi.org/10.1785/0120140134)|
