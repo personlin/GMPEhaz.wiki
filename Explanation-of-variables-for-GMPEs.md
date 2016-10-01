@@ -26,7 +26,7 @@
 |regionflag   | Region adjustment flag for BSSA14 model|0=Global<BR>1=China-Turkey<BR>2=Italy-Japan
 |msasflag     | Aftershock flag for ASK14 model | 0=Mainshock<BR>1=Aftershock
 |basinflag    | Basin adjustments flag for BSSA14 model|0=No<BR>1=YES|
-|region       | Region flag for KAAH14 model | 0=Turkey<BR>1 for Iran|
+|region       | Region flag for KAAH14 model | 0=Turkey<BR>1=Iran|
 |q0           | Quality factor for GK16 model|                 |
 |sourceclass  | Source type for Zh16Cru model |0=crustal<BR>3=Upper mantle|
-|sourceclass  | Source tyoe for Zh16Sub model |1=Subduction - Interface<BR>2=Subduction - Slab|
+|sourceclass  | Source tyoe for Zh16Sub model |1=Subduction-Interface<BR>2=Subduction-Slab|
