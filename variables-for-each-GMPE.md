@@ -1,4 +1,6 @@
 
+    cnames.CY08 <- c("Mag", "Rrup", "Rjb", "Prd", "Vs30", "Dip", "Ztor", "ftype", "Z1.0",
+                 "Vs30_class", "hwflag", "Rx", "regionflag")    
     cnames.CY14 <- c("Mag", "Rrup", "Rjb", "Prd", "Vs30", "Dip", "Ztor", "ftype", "Z1.0",
                     "Vs30_class", "hwflag", "Rx", "regionflag")
     cnames.ASK14 <- c("Mag", "Rrup", "Rjb", "Prd", "Dip", "ftype", "rupwidth", "Vs30", "hwflag",
