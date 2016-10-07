@@ -16,6 +16,8 @@
     cnames.GK16 <- c("Mag", "Rrup", "ftype", "Prd", "Vs30", "q0", "Z1.5")
     cnames.Lin11Rock <- c("Mag", "Rrup", "Prd", "hwflag")
     cnames.Lin11Soil <- c("Mag", "Rrup", "Prd", "hwflag")
+    cnames.Lin09 <- c("Mag", "Rrup", "Rrd", "Vs30", "ftype")
+    cnames.Sinotech12 <- c("Mag", "Rrup", "Rrd", "Vs30", "ftype")
     cnames.LL08Rock <- c("Mag", "Rrup", "depth", "ftype", "Prd")
     cnames.BCHydroSubV3 <- c("Mag", "ftype", "Rrup", "Vs30", "Prd", "forearc", "depth", "Rhypo")
     cnames.Youngs97Rock <- c("Mag", "Rrup", "Prd", "ftype", "depth")
