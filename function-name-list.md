@@ -5,6 +5,8 @@
 |loh96               |Loh96           |PGA          |                                               |
 |Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
 |Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
+|Lin2009             |Lin09           |PGA, 0.01 ~ 5.0   |Lin (2009)                                     |
+|TG09221_2012        |Sinotech12      |PGA, 0.01 ~ 10.0  |Sinotech (2012)                                |
 |Camp03_H            |Camp03H         |PGA, 0.05 ~ 4.0   |                                               |
 |CY_NGA_2008         |CY08            |PGA, 0.01 ~ 10.0  |[Chiou and Youngs (2008)](http://dx.doi.org/10.1193/1.2894832)|
 |CY_NGAWest2_2013    |CY14            |PGA, 0.01 ~ 10.0  |                                               |
