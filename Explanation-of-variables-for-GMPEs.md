@@ -7,7 +7,7 @@
 |Rx           | Rx distance (km)     |     |
 |Ry0          | Ry0 distance (km)    |     |
 |Prd          | Period (sec)         |     |
-|ftype        | Style of faulting| **Crustal Models**<BR>0 = Strike-slip<BR>0.5 = Oblique/Strike-slip<BR>1.0 = Reverse<BR>-0.5 = Oblique/Normal<BR>-1.0 = Normal<BR>**Subduction Models**<BR>0 = interface events <BR>1 = intraslab events <BR>|
+|ftype        | Style of faulting| **Crustal Models**<BR>0 = Strike-slip<BR>0.5 = Oblique/Reverse<BR>1.0 = Reverse<BR>-0.5 = Oblique/Normal<BR>-1.0 = Normal<BR>**Subduction Models**<BR>0 = interface events <BR>1 = intraslab events <BR>|
 |Dip          | Dip angle            |     |
 |rupwidth     | Rupture width (km)   |     |
 |depth        | Hypocentral depth (km)|    |
