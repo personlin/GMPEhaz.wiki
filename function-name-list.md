@@ -30,3 +30,4 @@
 |Zhaoetal2016_int<BR>Zhaoetal2016_slab|Zh16Sub|PGA, 0.01 ~ 5.0  |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)<BR>[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
 |KAAH_2015           |KAAH15          |PGA, 0.01 ~ 4.0   |[Kale et al.(2015)](http://dx.doi.org/10.1785/0120140134)|
 |GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and E. Kalkan.(2016)](http://dx.doi.org/10.1785/0120150194)|
+|Chao2017            |Chao2017        |PGA, 0.01 ~ 5.0   |                                              |
