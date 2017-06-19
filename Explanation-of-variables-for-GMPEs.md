@@ -29,4 +29,5 @@
 |basinflag    | Basin adjustments flag for BSSA14 model|0=No<BR>1=YES|
 |q0           | Quality factor for GK16 model|                 |
 |sourceclass  | Source type for Zh16Cru model |0=crustal<BR>3=Upper mantle|
-|sourceclass  | Source tyoe for Zh16Sub model |1=Subduction-Interface<BR>2=Subduction-Slab|
+|sourceclass  | Source type for Zh16Sub model |1=Subduction-Interface<BR>2=Subduction-Slab|
+|sourcetype   | Source type for Chao2017 model |0=Crustal<BR>1=Subduction|
