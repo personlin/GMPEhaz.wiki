@@ -31,3 +31,4 @@
     cnames.Zh16Sub <- c("Mag", "Rrup", "sclass", "Prd", "sourceclass", "depth")
     cnames.Chao2017 <- c("Mag", "Rrup", "ftype", "Vs30_class", "Vs30", "Prd", "sourcetype", "Ztor", "Z1.0", 
                      "msasflag")
+    cnames.AGA16.tw.C01 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30", "Ztor", "depth", "Rhypo")
