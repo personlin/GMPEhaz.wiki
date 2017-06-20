@@ -31,4 +31,4 @@
 |KAAH_2015           |KAAH15          |PGA, 0.01 ~ 4.0   |[Kale et al.(2015)](http://dx.doi.org/10.1785/0120140134)|
 |GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and E. Kalkan.(2016)](http://dx.doi.org/10.1785/0120150194)|
 |Chao2017            |Chao2017        |PGA, 0.01 ~ 5.0   |                                              |
-|AGA16_TW_C01        |AGA16.tw.C01    |PGa, 0.01 ~ 10.0  |                                              |
+|AGA16_TW_C01        |AGA16.tw.C01    |PGA, 0.01 ~ 10.0  |                                              |
