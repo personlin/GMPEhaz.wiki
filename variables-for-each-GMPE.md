@@ -19,6 +19,8 @@
     cnames.Lin09 <- c("Mag", "Rrup", "Rrd", "Vs30", "ftype")
     cnames.Sinotech12 <- c("Mag", "Rrup", "Rrd", "Vs30", "ftype")
     cnames.LL08Rock <- c("Mag", "Rrup", "depth", "ftype", "Prd")
+    cnames.LL08Soil <- c("Mag", "Rrup", "depth", "ftype", "Prd")
+    cnames.LL08 <- c("Mag", "Rrup", "depth", "ftype", "Prd", "Vs30")
     cnames.BCHydroSubV3 <- c("Mag", "ftype", "Rrup", "Vs30", "Prd", "forearc", "depth", "Rhypo")
     cnames.Youngs97Rock <- c("Mag", "Rrup", "Prd", "ftype", "depth")
     cnames.AB03 <- c("Mag", "Rrup", "Prd", "ftype", "depth", "Sc", "Sd", "Se")
@@ -27,3 +29,5 @@
     cnames.Zh06 <- c("Mag", "Rrup", "ftype", "sclass", "Prd", "sourceclass", "depth")
     cnames.Zh16Cru <- c("Mag", "Rrup", "ftype", "sclass", "Prd", "sourceclass", "depth")
     cnames.Zh16Sub <- c("Mag", "Rrup", "sclass", "Prd", "sourceclass", "depth")
+    cnames.Chao2017 <- c("Mag", "Rrup", "ftype", "Vs30_class", "Vs30", "Prd", "sourcetype", "Ztor", "Z1.0", 
+                     "msasflag")
