@@ -1,7 +1,7 @@
 |HAZ code            | R code         |Period range |Reference                                      | 
 |--------------------|----------------|-------------|-----------------------------------------------|
-|LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |Lin and Lee (2008)                             |
-|LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |Lin and Lee (2008)                             |
+|LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
+|LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |loh96               |Loh96           |PGA          |                                               |
 |Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
 |Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
@@ -21,8 +21,8 @@
 |BCHydroSub_V3       |BCHydroSubV3    |PGA, 0.02 ~ 10.0  |                                               |
 |youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   |Youngs et al. (1997)                           |
 |youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
-|AB03                |AB03            |PGA, 0.04 ~ 3.0   |Atkinson and Boore (2003)                      |
-|kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |Kanno et al. (2006)                            |
+|AB03                |AB03            |PGA, 0.04 ~ 3.0   |[Atkinson and Boore (2003)](http://www.bssaonline.org/cgi/content/abstract/93/4/1703)|
+|kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |[Kanno et al. (2006)](http://www.bssaonline.org/content/96/3/879.short)|
 |Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |Gregor et al. (2006)                           |
 |Zhaoetal2016_cru    |Zh16Cru         |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016a)](http://www.bssaonline.org/content/106/4/1552)|
 |Zhaoetal2016_int    |Zh16Inter       |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)|
