@@ -23,7 +23,7 @@
 |youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
 |AB03                |AB03            |PGA, 0.04 ~ 3.0   |[Atkinson and Boore (2003)](http://www.bssaonline.org/cgi/content/abstract/93/4/1703)|
 |kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |[Kanno et al. (2006)](http://www.bssaonline.org/content/96/3/879.short)|
-|Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |Gregor et al. (2006)                           |
+|Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |[Gregor et al. (2006)](http://srl.geoscienceworld.org/content/gssrl/77/2/160.full.pdf)|
 |Zhaoetal2016_cru    |Zh16Cru         |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016a)](http://www.bssaonline.org/content/106/4/1552)|
 |Zhaoetal2016_int    |Zh16Inter       |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)|
 |Zhaoetal2016_slab   |Zh16Slab        |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
