@@ -11,8 +11,8 @@
 |Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |[Zhao et al. (2006)](http://www.bssaonline.org/content/96/3/898.abstract)|
 |LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
-|Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
-|Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
+|Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |[Lin et al. (2011)](http://www.sciencedirect.com/science/article/pii/S001379521100113X)|
+|Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |[Lin et al. (2011)](http://www.sciencedirect.com/science/article/pii/S001379521100113X)|
 |Lin2009             |Lin09           |PGA, 0.01 ~ 5.0   |Lin (2009)                                     |
 |AC_2010             |AC10            |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
 |GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and E. Kalkan.(2016)](http://dx.doi.org/10.1785/0120150194)|
