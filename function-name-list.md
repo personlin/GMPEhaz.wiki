@@ -1,35 +1,35 @@
 |HAZ code            | R code         |Period range |Reference                                      | 
 |--------------------|----------------|-------------|-----------------------------------------------|
+|loh96               |Loh96           |PGA          |                                               |
+|youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   |Youngs et al. (1997)                           |
+|youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
+|AB03                |AB03            |PGA, 0.04 ~ 3.0   |[Atkinson and Boore (2003)](http://www.bssaonline.org/cgi/content/abstract/93/4/1703)|
+|Camp03_H            |Camp03H         |PGA, 0.05 ~ 4.0   |                                               |
 |GarciaH05           |Garcia05        |PGA, 0.04 ~ 5.0   |[García et al. (2005)](http://www.bssaonline.org/content/95/6/2272.abstract)|
+|kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |[Kanno et al. (2006)](http://www.bssaonline.org/content/96/3/879.short)|
+|Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |[Gregor et al. (2006)](http://srl.geoscienceworld.org/content/gssrl/77/2/160.full.pdf)|
+|Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |                     |
 |LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
-|loh96               |Loh96           |PGA          |                                               |
 |Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
 |Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |Lin et al. (2011)                              |
 |Lin2009             |Lin09           |PGA, 0.01 ~ 5.0   |Lin (2009)                                     |
+|AC_2010             |AC10            |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
+|GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and E. Kalkan.(2016)](http://dx.doi.org/10.1785/0120150194)|
 |TG09221_2012        |Sinotech12      |PGA, 0.01 ~ 10.0  |Sinotech (2012)                                |
-|Camp03_H            |Camp03H         |PGA, 0.05 ~ 4.0   |                                               |
 |CY_NGA_2008         |CY08            |PGA, 0.01 ~ 10.0  |[Chiou and Youngs (2008)](http://dx.doi.org/10.1193/1.2894832)|
 |CY_NGAWest2_2013    |CY14            |PGA, 0.01 ~ 10.0  |                                               |
 |ASK_NGAWest2_2013   |ASK14           |PGA, 0.01 ~ 10.0  |                                               |
 |BSSA_NGAWest2_2013  |BSSA14          |PGA, 0.01 ~ 10.0  |                                               |
 |CB_NGAWest2_2013    |CB14            |PGA, 0.01 ~ 10.0  |                                               |
 |I_NGAWest2_2013     |I14             |PGA, 0.01 ~ 10.0  |[Idriss (2014)](http://earthquakespectra.org/doi/abs/10.1193/070613EQS195M)                                               |
-|Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |                     |
 |ASB_2013            |ASB14           |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
-|AC_2010             |AC10            |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
 |Bindi_Hor_2013      |BI14            |PGA, 0.01 ~ 3.0   |                                               |
+|KAAH_2015           |KAAH15          |PGA, 0.01 ~ 4.0   |[Kale et al.(2015)](http://dx.doi.org/10.1785/0120140134)|
 |BCHydroSub_V3       |BCHydroSubV3    |PGA, 0.02 ~ 10.0  |                                               |
-|youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   |Youngs et al. (1997)                           |
-|youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
-|AB03                |AB03            |PGA, 0.04 ~ 3.0   |[Atkinson and Boore (2003)](http://www.bssaonline.org/cgi/content/abstract/93/4/1703)|
-|kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |[Kanno et al. (2006)](http://www.bssaonline.org/content/96/3/879.short)|
-|Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |[Gregor et al. (2006)](http://srl.geoscienceworld.org/content/gssrl/77/2/160.full.pdf)|
 |Zhaoetal2016_cru    |Zh16Cru         |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016a)](http://www.bssaonline.org/content/106/4/1552)|
 |Zhaoetal2016_int    |Zh16Inter       |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)|
 |Zhaoetal2016_slab   |Zh16Slab        |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
 |Zhaoetal2016_int<BR>Zhaoetal2016_slab|Zh16Sub|PGA, 0.01 ~ 5.0  |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)<BR>[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
-|KAAH_2015           |KAAH15          |PGA, 0.01 ~ 4.0   |[Kale et al.(2015)](http://dx.doi.org/10.1785/0120140134)|
-|GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and E. Kalkan.(2016)](http://dx.doi.org/10.1785/0120150194)|
 |Chao2017            |Chao2017        |PGA, 0.01 ~ 5.0   |                                              |
 |AGA16_TW_C01        |AGA16.tw.C01    |PGA, 0.01 ~ 10.0  |                                              |
