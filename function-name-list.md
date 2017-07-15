@@ -26,7 +26,7 @@
 |ASB_2013            |ASB14           |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
 |Bindi_Hor_2013      |BI14            |PGA, 0.01 ~ 3.0   |                                               |
 |KAAH_2015           |KAAH15          |PGA, 0.01 ~ 4.0   |[Kale et al.(2015)](http://dx.doi.org/10.1785/0120140134)|
-|BCHydroSub_V3       |BCHydroSubV3    |PGA, 0.02 ~ 10.0  |                                               |
+|BCHydroSub_V3       |BCHydroSubV3    |PGA, 0.02 ~ 10.0  |[Abrahamson et al. (2016)](http://earthquakespectra.org/doi/abs/10.1193/051712EQS188MR)|
 |Zhaoetal2016_cru    |Zh16Cru         |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016a)](http://www.bssaonline.org/content/106/4/1552)|
 |Zhaoetal2016_int    |Zh16Inter       |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)|
 |Zhaoetal2016_slab   |Zh16Slab        |PGA, 0.01 ~ 5.0   |[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
