@@ -1,8 +1,8 @@
 |HAZ code            | R code         |Period range |Reference                                      | 
 |--------------------|----------------|-------------|-----------------------------------------------|
 |loh96               |Loh96           |PGA          |                                               |
-|youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   |Youngs et al. (1997)                           |
-|youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |Youngs et al. (1997)                           |
+|youngs97_rock       |Youngs97Rock    |PGA, 0.075 ~ 3.0   |[Youngs et al. (1997)](http://srl.geoscienceworld.org/content/68/1/58.short)|
+|youngs97_soil       |Youngs97Soil    |PGA, 0.075 ~ 4.0   |[Youngs et al. (1997)](http://srl.geoscienceworld.org/content/68/1/58.short)|
 |AB03                |AB03            |PGA, 0.04 ~ 3.0   |[Atkinson and Boore (2003)](http://www.bssaonline.org/cgi/content/abstract/93/4/1703)|
 |Camp03_H            |Camp03H         |PGA, 0.05 ~ 4.0   |                                               |
 |GarciaH05           |Garcia05        |PGA, 0.04 ~ 5.0   |[García et al. (2005)](http://www.bssaonline.org/content/95/6/2272.abstract)|
