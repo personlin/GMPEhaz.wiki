@@ -1,5 +1,6 @@
 |HAZ code            | R code         |Period range |Reference                                      | 
 |--------------------|----------------|-------------|-----------------------------------------------|
+|GarciaH05           |Garcia05        |PGA, 0.04 ~ 5.0   |[García et al. (2005)](http://www.bssaonline.org/content/95/6/2272.abstract)|
 |LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |loh96               |Loh96           |PGA          |                                               |
