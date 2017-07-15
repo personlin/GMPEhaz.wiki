@@ -15,13 +15,13 @@
 |Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |[Lin et al. (2011)](http://www.sciencedirect.com/science/article/pii/S001379521100113X)|
 |Lin2009             |Lin09           |PGA, 0.01 ~ 5.0   |Lin (2009)                                     |
 |AC_2010             |AC10            |PGA, 0.01 ~ 2.0   |[Akkar and Cagan (2010)](http://web.boun.edu.tr/sinan.akkar/publications/22_Akkar_Cagnan_2010_BSSA_100_6_2978-2995.pdf)|
-|GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and E. Kalkan.(2016)](http://dx.doi.org/10.1785/0120150194)|
+|GK_Nov2012          |GK16            |PGA, 0.01 ~ 10.0  |[Graizer and Kalkan (2016)](http://dx.doi.org/10.1785/0120150194)|
 |TG09221_2012        |Sinotech12      |PGA, 0.01 ~ 10.0  |Sinotech (2012)                                |
 |CY_NGA_2008         |CY08            |PGA, 0.01 ~ 10.0  |[Chiou and Youngs (2008)](http://dx.doi.org/10.1193/1.2894832)|
-|CY_NGAWest2_2013    |CY14            |PGA, 0.01 ~ 10.0  |                                               |
-|ASK_NGAWest2_2013   |ASK14           |PGA, 0.01 ~ 10.0  |                                               |
-|BSSA_NGAWest2_2013  |BSSA14          |PGA, 0.01 ~ 10.0  |                                               |
-|CB_NGAWest2_2013    |CB14            |PGA, 0.01 ~ 10.0  |                                               |
+|CY_NGAWest2_2013    |CY14            |PGA, 0.01 ~ 10.0  |[Chiou and Youngs (2014)](http://earthquakespectra.org/doi/abs/10.1193/072813EQS219M)|
+|ASK_NGAWest2_2013   |ASK14           |PGA, 0.01 ~ 10.0  |[Abrahamson et al. (2014)](http://earthquakespectra.org/doi/abs/10.1193/070913EQS198M)|
+|BSSA_NGAWest2_2013  |BSSA14          |PGA, 0.01 ~ 10.0  |[Boore et al. (2014)](http://earthquakespectra.org/doi/abs/10.1193/070113EQS184M)|
+|CB_NGAWest2_2013    |CB14            |PGA, 0.01 ~ 10.0  |[Campbell and Bozorgnia (2014)](http://earthquakespectra.org/doi/abs/10.1193/062913EQS175M)|
 |I_NGAWest2_2013     |I14             |PGA, 0.01 ~ 10.0  |[Idriss (2014)](http://earthquakespectra.org/doi/abs/10.1193/070613EQS195M)                                               |
 |ASB_2013            |ASB14           |PGA, 0.01 ~ 4.0   |[Akkar et al. (2014)](http://web.boun.edu.tr/sinan.akkar/publications/34_Akkar_etal_HorizontalGMPE.pdf)        |
 |Bindi_Hor_2013      |BI14            |PGA, 0.01 ~ 3.0   |                                               |
