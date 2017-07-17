@@ -33,3 +33,5 @@
                      "msasflag")
     cnames.AGA16.tw.C01 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30", "Ztor", "depth", "Rhypo")
     cnames.Garcia05<- c("Mag", "Rrup", "Prd", "depth")
+    cnames.Mcverry2006Sub <- c("Mag", "Rrup", "Prd", "ftype", "Ztor", "Dip", "rupwidth", "depth", "Sc", "Sd")
+    cnames.MBR17 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30", "forearc", "depth", "Rhypo")
