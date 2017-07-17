@@ -8,6 +8,7 @@
 |GarciaH05           |Garcia05        |PGA, 0.04 ~ 5.0   |[García et al. (2005)](http://www.bssaonline.org/content/95/6/2272.abstract)|
 |kanno2006           |Kanno06         |PGA, 0.05 ~ 5.0   |[Kanno et al. (2006)](http://www.bssaonline.org/content/96/3/879.short)|
 |Gregor06Cas         |Gregor06        |PGA, 0.02 ~ 5.0   |[Gregor et al. (2006)](http://srl.geoscienceworld.org/content/gssrl/77/2/160.full.pdf)|
+|S02_McVerry_Subduction_2006|Mcverry2006Sub|PGA, 0.01 ~ 3.0|[McVerry et al. (2006)](http://bulletin.nzsee.org.nz/39/1/0001)|
 |Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |[Zhao et al. (2006)](http://www.bssaonline.org/content/96/3/898.abstract)|
 |LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
@@ -33,3 +34,4 @@
 |Zhaoetal2016_int<BR>Zhaoetal2016_slab|Zh16Sub|PGA, 0.01 ~ 5.0  |[Zhao et al. (2016b)](http://www.bssaonline.org/content/106/4/1518)<BR>[Zhao et al. (2016c)](http://www.bssaonline.org/content/106/4/1535)|
 |Chao2017            |Chao2017        |PGA, 0.01 ~ 5.0   |                                              |
 |AGA16_TW_C01        |AGA16.tw.C01    |PGA, 0.01 ~ 10.0  |                                              |
+|Montalva2017        |MBR17           |PGA, 0.02 ~ 10.0  |[Montalva et al. (2017)](http://www.bssaonline.org/content/107/2/901)|
