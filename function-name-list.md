@@ -12,7 +12,7 @@
 |Zhaoetal2006        |Zh06            |PGA, 0.01 ~ 5.0   |[Zhao et al. (2006)](http://www.bssaonline.org/content/96/3/898.abstract)|
 |LinLee08rock        |LL08Rock        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
 |LinLee08soil        |LL08Soil        |PGA, 0.01 ~ 5.0   |[Lin and Lee (2008)](http://www.bssaonline.org/content/98/1/220)|
-|AM09_Cas            |AM09            |0.01 ~ 10         |[Atkinson and Macias (2009)](http://doi.org/10.1785/0120080147)|
+|AM09_Cas            |AM09            |PGA, 0.01 ~ 10    |[Atkinson and Macias (2009)](http://doi.org/10.1785/0120080147)|
 |Lin_fw_rock<br>Lin_hw_rock |Lin11Rock|PGA, 0.01 ~ 5.0   |[Lin et al. (2011)](http://www.sciencedirect.com/science/article/pii/S001379521100113X)|
 |Lin_fw_soil<br>Lin_hw_soil |Lin11Soil|PGA, 0.01 ~ 5.0   |[Lin et al. (2011)](http://www.sciencedirect.com/science/article/pii/S001379521100113X)|
 |Lin2009             |Lin09           |PGA, 0.01 ~ 5.0   |[Lin (2009)](http://140.113.39.130/cgi-bin/gs32/ncugsweb.cgi?o=dncucdr&s=id=%22NCU91642007%22.&searchmode=basic)|
