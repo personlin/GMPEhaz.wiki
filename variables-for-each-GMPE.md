@@ -35,3 +35,4 @@
     cnames.Garcia05<- c("Mag", "Rrup", "Prd", "depth")
     cnames.Mcverry2006Sub <- c("Mag", "Rrup", "Prd", "ftype", "Ztor", "Dip", "rupwidth", "depth", "Sc", "Sd")
     cnames.MBR17 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30", "forearc", "depth", "Rhypo")
+    cnames.AM09<- c("Mag", "Rrup", "Prd")
