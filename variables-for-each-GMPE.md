@@ -1,8 +1,11 @@
 cnames.AB03 <- c("Mag", "Rrup", "Prd", "ftype", "depth", "Sc", "Sd", 
                  "Se")
+
 cnames.AC10 <- c("Mag", "Rjb", "Prd", "ftype", "Vs30")
+
 cnames.AGA16.tw.C01 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30", "Ztor", 
                          "depth", "Rhypo")
+
 cnames.AM09<- c("Mag", "Rrup", "Prd")
 cnames.Arroyo2010 <- c("Mag", "Rrup", "Prd")
 cnames.ASB14 <- c("Mag", "Rjb", "Prd", "ftype", "Vs30")
