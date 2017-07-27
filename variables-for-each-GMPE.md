@@ -42,6 +42,8 @@
     cnames.Loh96 <- c("Mag", "Rrup")
     cnames.MBR17 <- c("Mag", "Rrup", "Prd", "ftype", "Vs30", "forearc", "depth", "Rhypo")
     cnames.Mcverry2006Sub <- c("Mag", "Rrup", "Prd", "ftype", "Ztor", "Dip", "rupwidth", "depth", "Sc", "Sd")
+    cnames.PhungCru17 <- c("Mag", "Rrup", "Prd", "Vs30", "Dip", "Ztor", "ftype", "Z1.0", "Vs30_class", "msasflag", "regionflag")
+    cnames.PhungSub17 <- c("Mag, "Rrup", "Prd", "ftype", "Vs30", "Z1.0", "Ztor", "regionflag")
     cnames.Sinotech12 <- c("Mag", "Rrup", "Rrd", "Vs30", "ftype")
     cnames.Youngs97Rock <- c("Mag", "Rrup", "Prd", "ftype", "depth")
     cnames.Youngs97Soil <- c("Mag", "Rrup", "Prd", "ftype", "depth")
