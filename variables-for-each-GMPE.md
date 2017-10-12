@@ -53,5 +53,5 @@
     cnames.Zh16Slab <- c("Mag", "Rrup", "sclass", "Prd", "depth")
     cnames.Zh16Sub <- c("Mag", "Rrup", "sclass", "Prd", "sourceclass", "depth")
     cnames.Cru.Com.001 <- c("Mag", "Rrup", "Rjb", "Ztor", "ftype", "Dip", "rupwidth", "Rx", "hwflag", "Prd")
-    cnames.Sub.Intra.Com.001 <- c("Mag", "Rrup", "Ztor", Prd")
-    cnames.Sub.Inter.Com.001 <- c("Mag", "Rrup", "Ztor", Prd")
+    cnames.Sub.Intra.Com.001 <- c("Mag", "Rrup", "Ztor", "Prd")
+    cnames.Sub.Inter.Com.001 <- c("Mag", "Rrup", "Ztor", "Prd")
