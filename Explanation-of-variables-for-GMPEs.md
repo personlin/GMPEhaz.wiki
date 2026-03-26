@@ -4,8 +4,8 @@
 |Rjb          | Joyner and Boore distance (km)|    |
 |Rrup         | Rupture distance (km)|     |
 |Rhypo        | hypocentral distance (km)     |    |
-|Rx           | Rx distance (km)     |     |
-|Ry0          | Ry0 distance (km)    |     |
+|Rx           | Rx distance (km)     | Horizontal distance to top edge of rupture    |
+|Ry0          | Ry0 distance (km)    | Horizontal distance off the end of rupture    |
 |Prd          | Period (sec)         |PGA = 0.0 <BR> PGV = -1.0 <BR> PGD = -2.0|
 |ftype        | Style of faulting| **Crustal Models**<BR>0 = Strike-slip<BR>0.5 = Oblique/Reverse<BR>1.0 = Reverse<BR>-0.5 = Oblique/Normal<BR>-1.0 = Normal<BR>**Subduction Models**<BR>0 = interface events <BR>1 = intraslab events <BR>|
 |Dip          | Dip angle            |     |
